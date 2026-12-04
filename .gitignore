@@ -1,0 +1,17 @@
+﻿# Fichiers compilés Java et Maven
+target/
+*.class
+*.jar
+*.war
+
+# Dossiers des IDE (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
